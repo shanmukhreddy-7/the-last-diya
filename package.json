@@ -1,0 +1,23 @@
+{
+  "name": "the-last-diya",
+  "version": "1.0.0",
+  "description": "A Diwali puzzle adventure",
+  "scripts": {
+    "test": "node test.mjs",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "shanmukhreddy-7",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/cinzel": "^6.0.0",
+    "@fontsource/dm-sans": "^6.0.0",
+    "playwright": "^1.66.1",
+    "vite": "^8.4.6"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The Last Diya • A Diwali Puzzle Adventure</title>
+    <meta name="theme-color" content="#081225" />
+  </head>
+  <body>
+    <div id="scene"></div>
+    <div id="embers"></div>
+    <header>
+      <button id="home" aria-label="Main menu">❖</button
+      ><span id="brand">THE LAST DIYA</span
+      ><button id="sound" aria-label="Toggle sound"></button>
+    </header>
+    <main id="intro">
+      <small>✦　 A DIWALI TALE　 ✦</small>
+      <h1>The Last<br /><b>Diya</b></h1>
+      <p>
+        One flame remains. Carry it across the city<br />and bring the night
+        back to life.
+      </p>
+      <button class="gold" id="start">Begin journey　 →</button
+      ><button id="levels">Chapters</button>
+    </main>
+    <section id="game" hidden>
+      <small id="chapter"></small>
+      <h2 id="name"></h2>
+      <div id="board"></div>
+      <div id="stats"></div>
+      <div id="tip" aria-live="polite"></div>
+      <footer>
+        <button id="undo">↶　Undo</button><button id="reset">⟳　Restart</button
+        ><button id="hint">✧　Hint</button><button id="help">?　Rules</button>
+      </footer>
+    </section>
+    <dialog>
+      <small id="eyebrow"></small>
+      <h2 id="heading"></h2>
+      <div id="copy"></div>
+      <div id="actions"></div>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
